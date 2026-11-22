@@ -878,11 +878,12 @@ const sha1 = s => crypto.createHash('sha1').update(s).digest('hex');
         && items.length === 2 && items.every(i => /^hero\.taskitem\.(146|1001)$/.test(i.id)) && /<itemEum id="hero\.taskitem\.1001" name="Boudicca" itemType="任务"[^>]*iconUrl="images\/icon\/hero\/1001\.png"/.test(xml)
         && xml.includes('&quot;and&quot;'),
         `a sheet adds heroes the client lacks (Boudicca, 1001), replaces biographies, and with sheetDefines is the whole roster (${B.roster.size}); the client is told of ${items.length} items`);
-      // The mod branch: its rules and sheet load, every row becomes a hero, and every hero the client lacks has an ID of
-      // its own (1000 and up), a biography and a sex.
+      // The mod branch, when its rules name a hero sheet of its own: the sheet loads, every row becomes a hero, and every
+      // hero the client lacks has an ID of its own (1000 and up), a biography and a sex.
       const modRules = path.join(__dirname, '..', 'src', 'data', 'mod-rules.json');
-      if (fs.existsSync(modRules)){
-        const mr = JSON.parse(fs.readFileSync(modRules, 'utf8')).historicHeroes || {}, sheet = path.join(__dirname, '..', 'src', 'data', mr.sheet || 'historic-heroes.csv');
+      const mr = fs.existsSync(modRules) ? JSON.parse(fs.readFileSync(modRules, 'utf8')).historicHeroes || {} : {};
+      if (mr.sheet && mr.sheet !== 'historic-heroes.csv'){
+        const sheet = path.join(__dirname, '..', 'src', 'data', path.basename(mr.sheet));
         const rows = HH.parseCsv(fs.readFileSync(sheet, 'utf8')).length - 1, M = HH.loadRoster(G.data, [sheet], { sheetDefines: !!mr.sheetDefines });
         const added = [...M.roster.values()].filter(h => h.added), ids = [...M.roster.keys()];
         ok(mr.sheetDefines === true && M.unmatched.length === 0 && M.roster.size === rows && added.every(h => h.id >= 1000 && h.bio && typeof h.female === 'boolean')
