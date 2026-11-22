@@ -3,7 +3,9 @@
 const { REPORT_TYPE } = require('../reports');
 
 module.exports = (game, H) => {
-  H['common.getItemDefXml'] = (conn, d, cmd) => game.reply(conn, cmd, { itemXml: '<itemDef><items/><special/><special2/></itemDef>' });
+  // Items the client doesn't know (or knows differently): historic heroes added or changed by the sheet. Live sends
+  // its newer items this way; with nothing to add the list is empty.
+  H['common.getItemDefXml'] = (conn, d, cmd) => game.reply(conn, cmd, { itemXml: game.hh?.itemXml() || '<?xml version="1.0" encoding="UTF-8"?><itemdef><items/><special/><special2/></itemdef>' });
   H['shop.buy'] = (conn, d, cmd) => {
     const p = conn.player, err = game.items.buy(p, d.itemId, d.amount);
     if (err) return game.fail(conn, cmd, err[0], err[1]);

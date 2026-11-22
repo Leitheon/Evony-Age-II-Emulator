@@ -75,9 +75,26 @@ export const ItemEumDefine = {
   },
   getItemEum(id: string){ return this.itemArray[id]; },
   getItemEumArray(){ return this.itemArray; },
-  getPacketItemEumArray(){ return [] as ItemEum[]; },
-  getPacketItemEumArray2(){ return [] as ItemEum[]; },
+  getPacketItemEumArray(){ return P1; },
+  getPacketItemEumArray2(){ return P2; },
+  // common.getItemDefXml: items the server knows and the client's own list doesn't (live: its newer gift boxes; the
+  // local server: historic heroes its sheet adds or changes), and the "special" packs. ItemEumDefine.addPacketItem.
+  addPacketItem(xml: string){
+    let doc: Document;
+    try { doc = new DOMParser().parseFromString(xml, 'text/xml'); } catch { return 0; }
+    if (doc.getElementsByTagName('parsererror').length) return 0;
+    const items = this.itemArray; let n = 0;
+    for (const el of Array.from(doc.querySelectorAll('items > itemEum'))){
+      const a = attrs(el); if (!a.id) continue;
+      items[a.id] = { id: a.id, name: a.name ?? '', itemType: a.itemType ?? '', dayLimit: num(a.dayLimit), userLimit: num(a.userLimit), desc: a.desc ?? '', itemDesc: a.itemDesc ?? '', iconUrl: a.iconUrl ?? '', price: num(a.price), heroItem: a.heroItem === 'true', playerItem: a.playerItem === 'true' };
+      n++;
+    }
+    const pack = (sel: string) => Array.from(doc.querySelectorAll(sel)).map(el => attrs(el).id).filter(Boolean).map(id => items[id] ?? ({ id, name: id } as ItemEum));
+    P1 = pack('special > pack'); P2 = pack('special2 > pack');
+    return n;
+  },
 };
+let P1: ItemEum[] = [], P2: ItemEum[] = [];
 
 export interface EquipTechEum { tid: string; iconURL: string; name: string; desc: string; buildArr: Array<{ name: string; typeId: string; lev: string }>; itemArr: Array<{ name: string; id: string; num: string }>; upgradeArr: Array<{ name: string; id: string; num: string }> }
 let E: { techs: Record<string, EquipTechEum>; wiki: Record<number, { name: string; wikiDesc: string }> } | null = null;

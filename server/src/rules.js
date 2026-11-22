@@ -162,6 +162,8 @@ const DEFAULTS = {
     maxLevel: 150, pointsPerLevel: 2,             // live: the hero ranking's top 594 are historic heroes at 150,
                                                   // most holding exactly 300 points over the sheet (2 a level)
     hiredLoyalty: 70,                             // UNVERIFIED: loyalty right after hiring
+    sheet: 'historic-heroes.csv',                 // the sheet (src/data/, or the data folder's copy first)
+    sheetDefines: false,                          // true: only the sheet's heroes, under its names (the mod)
   },
   heroFemaleChance: 0.25,          // UNVERIFIED: share of Inn heroes who are women (the client has 25 male and 9 female portraits)
   heroSalaryPerLevel: 20,          // gold an hour per hero level (the client's HeroConstants.SALARY_PRE_LEVEL)
@@ -623,11 +625,19 @@ function merge(a, b){
   return o;
 }
 
+// The rules: DEFAULTS, then the mod's own (src/data/mod-rules.json, which only the mod branch has), then the
+// server's data/rules.json.
 function loadRules(dataDir, log){
+  let rules = DEFAULTS;
+  const mod = path.join(__dirname, 'data', 'mod-rules.json');
+  if (fs.existsSync(mod)){
+    try { rules = merge(rules, JSON.parse(fs.readFileSync(mod, 'utf8'))); }
+    catch (e){ log.warn(`Ignoring src/data/mod-rules.json: ${e.message}`); }
+  }
   const file = path.join(dataDir, 'rules.json');
-  if (!fs.existsSync(file)) return DEFAULTS;
-  try { return merge(DEFAULTS, JSON.parse(fs.readFileSync(file, 'utf8'))); }
-  catch (e){ log.warn(`Ignoring data/rules.json: ${e.message}`); return DEFAULTS; }
+  if (!fs.existsSync(file)) return rules;
+  try { return merge(rules, JSON.parse(fs.readFileSync(file, 'utf8'))); }
+  catch (e){ log.warn(`Ignoring data/rules.json: ${e.message}`); return rules; }
 }
 
 module.exports = { loadRules, DEFAULTS };

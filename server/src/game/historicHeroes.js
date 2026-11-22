@@ -9,6 +9,12 @@
 // Names, biographies and portraits come from the client (its hero.taskitem.N items; portrait
 // images/icon/hero/N.png). Base stats (level 1) come from Fox's sheet, src/data/historic-heroes.csv; a
 // data/historic-heroes.csv next to world.json replaces it. Heroes the sheet doesn't cover yet get estimated stats.
+//
+// The sheet can also add heroes the client doesn't have (m3.128, for the mod): a row whose ID isn't one of the
+// client's is a new hero, with its own Bio and Sex columns; its portrait is images/icon/hero/<ID>.png (put it in
+// public/images/icon/hero/). A Bio column replaces a client hero's biography. With rules.historicHeroes.sheetDefines
+// the sheet is the whole roster: its names, and only its heroes. Wherever a hero's name or biography isn't the
+// client's own, the client is told (common.getItemDefXml, as live tells it about items newer than it is).
 const fs = require('fs');
 const path = require('path');
 const world = require('./world');
@@ -43,28 +49,37 @@ function parseCsv(text){
 // A stable pseudo-random number in [0, 1) for estimated stats.
 const hash = (id, salt) => { let h = Math.imul(id ^ 0x9e3779b9, 0x85ebca6b) ^ Math.imul(salt + 0x632be5ab, 0xc2b2ae35); h = Math.imul(h ^ (h >>> 16), 0x7feb352d); h ^= h >>> 15; return (h >>> 0) / 4294967296; };
 
-// The roster: { id, name, bio, portrait, pol, int, atk, ldr, female, estimated }
-function loadRoster(data, csvFiles){
+// The roster: { id, name, bio, portrait, pol, int, atk, ldr, female, estimated, clientName, clientBio, added }
+// opts.sheetDefines: only the sheet's heroes, under the sheet's names.
+function loadRoster(data, csvFiles, opts = {}){
   const roster = new Map();
   for (const it of Object.values(data.items)){
     const m = /^hero\.taskitem\.(\d+)$/.exec(it.id); if (!m) continue;
     const id = Number(m[1]), name = it.name.trim();
-    roster.set(id, { id, name, bio: it.desc.trim(), portrait: `images/icon/hero/${id}.png`, female: FEMALE.test(name), estimated: true });
+    roster.set(id, { id, name, bio: it.desc.trim(), portrait: `images/icon/hero/${id}.png`, female: FEMALE.test(name), estimated: true, clientName: it.name, clientBio: it.desc });
   }
   const file = csvFiles.find(f => fs.existsSync(f));
-  const unmatched = [];
+  const unmatched = [], inSheet = new Set();
   if (file){
     const rows = parseCsv(fs.readFileSync(file, 'utf8'));
     const head = rows.shift().map(h => fold(h));
     const col = k => head.findIndex(h => h.startsWith(k));
-    const iName = col('heroname') >= 0 ? col('heroname') : 0, iPol = col('politic'), iInt = col('intel'), iAtk = col('attack'), iLdr = col('leader'), iImg = col('image');
+    // (Columns by their headings: Politics or Pol, Attack or Atk, Intelligence or Int, Leadership or Ldr.)
+    const any = (...ks) => { for (const k of ks){ const i = col(k); if (i >= 0) return i; } return -1; };
+    const iName = any('heroname', 'name') >= 0 ? any('heroname', 'name') : 0, iPol = any('politic', 'pol'), iInt = any('intel', 'int'), iAtk = any('attack', 'atk'), iLdr = any('leader', 'ldr');
+    const iImg = col('image') >= 0 ? col('image') : head.indexOf('id'), iBio = col('bio') >= 0 ? col('bio') : col('descr'), iSex = col('sex') >= 0 ? col('sex') : col('gender');
     const byFold = new Map([...roster.values()].map(h => [fold(h.name), h]));
     const taken = new Set();
-    const num = v => { const n = Number(String(v ?? '').trim()); return Number.isFinite(n) && String(v).trim() !== '' ? n : null; };
+    const num = v => { const t = String(v ?? '').trim(), n = Number(t); return t !== '' && Number.isFinite(n) ? n : null; };
     for (const r of rows){
       const name = (r[iName] || '').trim(); if (!name) continue;
       let h = null; const img = num(r[iImg]);
       if (img != null && roster.has(img) && !taken.has(img)) h = roster.get(img);
+      // A hero the client doesn't have: the row's ID is his.
+      else if (img != null && Number.isSafeInteger(img) && img > 0 && !roster.has(img)){
+        h = { id: img, name, bio: '', portrait: `images/icon/hero/${img}.png`, female: FEMALE.test(name), estimated: true, added: true };
+        roster.set(img, h); byFold.set(fold(name), h);
+      }
       if (!h){ const f = byFold.get(fold(name)); if (f && !taken.has(f.id)) h = f; }
       if (!h){
         let best = null, bd = 4; const fn = fold(name);
@@ -77,14 +92,20 @@ function loadRoster(data, csvFiles){
         if (fn.length >= 8) h = [...roster.values()].find(c => !taken.has(c.id) && (fold(c.name).startsWith(fn) || fold(c.name.replace(/\(.*\)/, '')) === fn)) || null;
       }
       if (!h){ unmatched.push(name); continue; }
-      taken.add(h.id); h.sheetName = name;
+      taken.add(h.id); h.sheetName = name; inSheet.add(h.id);
+      if (opts.sheetDefines || h.added) h.name = name;
+      const bio = iBio >= 0 ? String(r[iBio] || '').trim() : '', sex = iSex >= 0 ? String(r[iSex] || '').trim().toUpperCase() : '';
+      if (bio) h.bio = bio;
+      if (sex) h.female = sex.startsWith('F') || sex.startsWith('W');
       const vals = { pol: num(r[iPol]), int: num(r[iInt]), atk: num(r[iAtk]), ldr: num(r[iLdr]) };
       for (const [k, v] of Object.entries(vals)) if (v != null) h[k] = v;
       h.estimated = Object.values(vals).some(v => v == null);
     }
   }
+  if (opts.sheetDefines && file) for (const id of [...roster.keys()]) if (!inSheet.has(id)) roster.delete(id);
   // The client lists a few heroes twice (Ibn Khaldun, Meister Eckhart); the copy without a row gets the other's stats.
   for (const h of roster.values()){
+    if (opts.sheetDefines) break;
     if (h.sheetName) continue;
     const twin = [...roster.values()].find(o => o !== h && o.sheetName && fold(o.name) === fold(h.name));
     if (twin){ for (const k of ['pol', 'int', 'atk', 'ldr']) if (twin[k] != null) h[k] = twin[k]; h.estimated = twin.estimated; h.sheetName = twin.sheetName; }
@@ -100,14 +121,38 @@ function loadRoster(data, csvFiles){
   return { roster, file, unmatched };
 }
 
+const xmlAttr = s => String(s ?? '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/[\r\n\t]+/g, ' ');
+// The client's item for each hero whose name or biography isn't the client's own (or who is new to it), in the
+// client's own form for hero.taskitem.N (as its item list has them; live sends items this way).
+function heroItems(roster){
+  const out = [];
+  for (const h of roster.values()){
+    if (!h.added && h.name === h.clientName?.trim() && h.bio === h.clientBio?.trim()) continue;
+    out.push({ id: `hero.taskitem.${h.id}`, name: h.name, itemType: '任务', dayLimit: 0, userLimit: 0, desc: h.bio, itemDesc: h.name, iconUrl: h.portrait, price: 0 });
+  }
+  return out;
+}
+function itemXml(items){
+  const rows = items.map(it => `<itemEum ${Object.entries(it).map(([k, v]) => `${k}="${xmlAttr(v)}"`).join(' ')}/>`);
+  return `<?xml version="1.0" encoding="UTF-8"?><itemdef><items>${rows.join('')}</items><special/><special2/></itemdef>`;
+}
+
 class HistoricHeroLogic {
   constructor(game, dataDir){
     this.g = game;
-    const { roster, file, unmatched } = loadRoster(game.data, [path.join(dataDir || '', 'historic-heroes.csv'), path.join(__dirname, '..', 'data', 'historic-heroes.csv')]);
+    const r = game.rules?.historicHeroes || {}, sheet = path.basename(r.sheet || 'historic-heroes.csv');
+    const { roster, file, unmatched } = loadRoster(game.data, [path.join(dataDir || '', sheet), path.join(__dirname, '..', 'data', sheet)], { sheetDefines: !!r.sheetDefines });
     this.roster = roster;
     this.source = file;
     this.unmatched = unmatched;
     this.byField = new Map();
+    // Heroes the client doesn't know, or knows by another name or biography: the client is told (getItemDefXml),
+    // and the server's own item list has them too.
+    this.items = heroItems(roster);
+    for (const it of this.items){ const had = game.data.items[it.id]; game.data.items[it.id] = { ...(had || {}), ...it }; }
+  }
+  // common.getItemDefXml: the client adds these to its item list (live sends its newer items this way).
+  itemXml(){ return itemXml(this.items);
   }
   get rules(){ return this.g.rules.historicHeroes; }
   get db(){ return this.g.store.db; }
@@ -116,7 +161,7 @@ class HistoricHeroLogic {
   seed(){
     this.db.hh = this.db.hh || {};
     this.byField.clear();
-    for (const [id, s] of Object.entries(this.db.hh)) if (s.status === 'free' && s.fieldId != null) this.byField.set(s.fieldId, Number(id));
+    for (const [id, s] of Object.entries(this.db.hh)) if (s.status === 'free' && s.fieldId != null && this.roster.has(Number(id))) this.byField.set(s.fieldId, Number(id));
     let placed = 0;
     for (const h of this.roster.values()){
       const s = this.db.hh[h.id];
@@ -307,4 +352,4 @@ class HistoricHeroLogic {
   release(id){ this.place(id); }
 }
 
-module.exports = { HistoricHeroLogic, loadRoster, parseCsv, QUEST_BASE, QUEST_AWARD };
+module.exports = { heroItems, itemXml, HistoricHeroLogic, loadRoster, parseCsv, QUEST_BASE, QUEST_AWARD };

@@ -8,6 +8,7 @@ import { appBackground } from './flex/skin';
 import { FlexView, type FlexApi, type UseHook } from './flex/FlexView';
 import { net, sha1 } from '../net/socket';
 import { setPlayer } from '../state/game';
+import { ItemEumDefine } from '../shims/eum';
 import { msg } from '../data/client';
 import { alertWin } from './windows/alert';
 import { Popups } from './windows/popups';
@@ -45,7 +46,13 @@ export async function login(user: string, pass: string){
   let r = await tryWith(first), used = first;
   // On an official server, "Incorrect account or password." with one form: once more with the other, on a new connection.
   if (live && r.ok === WRONG_PASSWORD){ net.close(); used = !first; r = await tryWith(used); }
-  if (r.ok === 1 && r.player){ if (live) keepPt(used); setPlayer(r.player); return null; }
+  if (r.ok === 1 && r.player){
+    if (live) keepPt(used);
+    setPlayer(r.player);
+    // Items the server knows and this client doesn't (as the Flash client asks at the start, MainFrame.onItemDefXml).
+    net.call('common.getItemDefXml', {}).then((d: { itemXml?: string }) => { if (d?.itemXml) ItemEumDefine.addPacketItem(d.itemXml); }).catch(() => {});
+    return null;
+  }
   net.close();
   return r.errorMsg || msg('登录失败') || 'Login failed.';
 }

@@ -8,6 +8,19 @@ Nothing from the game ships in this folder. Building costs, build times, troop s
 research data are read at startup from **your** copy of the client, and art is fetched from
 Evony's CDN on demand and cached in `cache/`, the same way your browser cache holds it.
 
+## What works (milestone 3.128)
+
+- **The historic hero sheet can add heroes** the client doesn't have: a row with an ID of its own (1000 and up), a Bio
+  and a Sex; the portrait is `images/icon/hero/<ID>.png`, served from `public/images/icon/hero/` when it's there. A
+  Bio column replaces a client hero's biography. `rules.historicHeroes.sheet` names the sheet, and `sheetDefines`
+  makes it the whole roster under its own names (the mod uses both). Stat columns may be headed Pol/Atk/Int/Ldr too.
+- **Items the client doesn't know reach it as live's do**: `common.getItemDefXml` sends the client its item form of
+  every historic hero added or changed by the sheet (none with the faithful sheet). The browser client now asks for
+  them after logging in and adds them to its item list, as the Flash client does (on live this names newer items,
+  like the Valentine's gift box).
+- **Mod rules**: `src/data/mod-rules.json`, if there (the mod branch), is merged over the defaults before the data
+  folder's `rules.json`.
+
 ## What works (milestone 3.127)
 
 - **The market listing comes as live's** (trade.searchTrades, CC2 recordings): bids highest first, and the five

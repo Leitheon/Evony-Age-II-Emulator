@@ -854,6 +854,27 @@ const sha1 = s => crypto.createHash('sha1').update(s).digest('hex');
         `historic heroes have attack and intelligence the right way round (Genghis Khan 97 attack, Isaac Newton 98 intelligence), with only ${R.filter(h => h.estimated).length} estimated`);
       const old = { historic: by('Isaac Newton').id, base: { pol: 80, atk: 98, int: 50 }, leadership: 90 };
       ok(srv.game.hh.sync(old) && old.base.atk === 50 && old.base.int === 98 && !srv.game.hh.sync(old), 'a historic hero hired under the old sheet takes the corrected stats once');
+      // m3.128: the faithful sheet changes nothing the client knows, so the client is told of no items.
+      const defs = await c.call('common.getItemDefXml', {});
+      ok(srv.game.hh.items.length === 0 && /<itemdef><items><\/items>|<itemdef><items\/>/.test(defs.itemXml), 'with the faithful sheet the client is told of no new items (common.getItemDefXml)');
+    }
+    {
+      // m3.128 (the mod): a sheet can add heroes the client doesn't have (an ID of its own, a Bio, a Sex), replace a
+      // client hero's biography, and with sheetDefines be the whole roster under its own names. The client is told
+      // of every hero it doesn't know or knows differently, in its own item form.
+      const HH = require('../src/game/historicHeroes'), dir = path.join(dataDir, 'hh-sheet-test');
+      fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir, { recursive: true });
+      const f = path.join(dir, 'sheet.csv');
+      fs.writeFileSync(f, 'ID,Name,Pol,Atk,Int,Ldr,Sex,Bio\n146,Julius Caesar,90,95,91,140,M,"Caesar crossed the Rubicon, ""and"" that was that."\n1001,Boudicca,55,88,70,130,F,Boudicca led the Iceni against Rome.\n,Isaac Newton,60,40,99,70,,\n');
+      const A = HH.loadRoster(G.data, [f]), B = HH.loadRoster(G.data, [f], { sheetDefines: true });
+      const a146 = A.roster.get(146), a1001 = A.roster.get(1001), b146 = B.roster.get(146), bNewton = [...B.roster.values()].find(h => h.name === 'Isaac Newton');
+      const items = HH.heroItems(B.roster), xml = HH.itemXml(items);
+      ok(a1001?.name === 'Boudicca' && a1001.female === true && a1001.atk === 88 && a1001.portrait === 'images/icon/hero/1001.png' && a1001.bio.startsWith('Boudicca led')
+        && a146.name !== 'Julius Caesar' && a146.bio.startsWith('Caesar crossed the Rubicon, "and"') && a146.atk === 95 && A.roster.size === srv.game.hh.roster.size + 1
+        && B.roster.size === 3 && b146.name === 'Julius Caesar' && bNewton?.int === 99
+        && items.length === 2 && items.every(i => /^hero\.taskitem\.(146|1001)$/.test(i.id)) && /<itemEum id="hero\.taskitem\.1001" name="Boudicca" itemType="任务"[^>]*iconUrl="images\/icon\/hero\/1001\.png"/.test(xml)
+        && xml.includes('&quot;and&quot;'),
+        `a sheet adds heroes the client lacks (Boudicca, 1001), replaces biographies, and with sheetDefines is the whole roster (${B.roster.size}); the client is told of ${items.length} items`);
     }
     {
       const ql2 = await c.call('quest.getQuestList', { castleId: castle.id, typeId: 2000000 });
