@@ -630,7 +630,8 @@ function merge(a, b){
 function loadRules(dataDir, log){
   let rules = DEFAULTS;
   const mod = path.join(__dirname, 'data', 'mod-rules.json');
-  if (fs.existsSync(mod)){
+  // (EVONY_FAITHFUL=1: without them, as the tests run, so the faithful game is what they check on either branch.)
+  if (fs.existsSync(mod) && process.env.EVONY_FAITHFUL !== '1'){
     try { rules = merge(rules, JSON.parse(fs.readFileSync(mod, 'utf8'))); }
     catch (e){ log.warn(`Ignoring src/data/mod-rules.json: ${e.message}`); }
   }
