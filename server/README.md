@@ -8,6 +8,18 @@ Nothing from the game ships in this folder. Building costs, build times, troop s
 research data are read at startup from **your** copy of the client, and art is fetched from
 Evony's CDN on demand and cached in `cache/`, the same way your browser cache holds it.
 
+## The mod (this branch)
+
+`src/data/mod-rules.json` holds the mod's rules, merged over the faithful defaults (the tests leave it out with
+`EVONY_FAITHFUL=1`, so they check the faithful game, plus the mod's own sheet).
+
+- **Historic heroes**: Fox's list, `src/data/historic-heroes-mod.csv` (1046 heroes, his stats and biographies), is
+  the whole roster; client heroes not on it don't appear. 581 are client heroes and keep the client's portrait
+  (some under a new name: Taizu of Song is the client's Emperor Taizu, 203). 465 are new, IDs 1001 to 1465, and
+  have no portrait yet: `docs/mod-heroes-without-art.csv` lists them. A portrait goes in
+  `public/images/icon/hero/<ID>.png`, which the server serves before the cache and the CDN; until then the client
+  shows no picture for that hero.
+
 ## What works (milestone 3.128)
 
 - **The historic hero sheet can add heroes** the client doesn't have: a row with an ID of its own (1000 and up), a Bio

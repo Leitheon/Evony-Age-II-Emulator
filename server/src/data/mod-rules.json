@@ -1,0 +1,6 @@
+{
+  "historicHeroes": {
+    "sheet": "historic-heroes-mod.csv",
+    "sheetDefines": true
+  }
+}
