@@ -1,0 +1,1 @@
+{"name":"view.module.info.ArmyInfoDataGrid_inlineComponent6","base":"view.ui.RemainTimeLabel","self":{"props":{},"styles":{},"events":{}},"root":null,"bindings":[{"to":"this.remainTime","expr":"data.reachTime"}],"error":null}

@@ -1,0 +1,1 @@
+{"name":"view.ui.CreatPlayerMap","base":"mx.containers.Canvas","self":{"props":{"width":140,"height":130},"styles":{},"events":{"creationComplete":"___CreatPlayerMap_Canvas1_creationComplete"}},"root":{"type":"mx.containers.Canvas","props":{"width":140,"height":130}},"bindings":[],"error":null}

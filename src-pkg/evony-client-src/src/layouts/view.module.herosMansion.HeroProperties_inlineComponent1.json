@@ -1,0 +1,1 @@
+{"name":"view.module.herosMansion.HeroProperties_inlineComponent1","base":"view.module.herosMansion.HeroLabel","self":{"props":{"styleDeclaration":{"$ref":"CSSStyleDeclaration()"},"color":5312268},"styles":{},"events":{"click":"___HeroProperties_inlineComponent1_HeroLabel1_click"}},"root":null,"bindings":[{"to":"this.office","expr":"data.status"}],"error":null}

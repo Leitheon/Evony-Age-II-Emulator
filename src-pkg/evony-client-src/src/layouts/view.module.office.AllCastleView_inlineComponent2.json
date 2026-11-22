@@ -1,0 +1,1 @@
+{"name":"view.module.office.AllCastleView_inlineComponent2","base":"mx.controls.Label","self":{"props":{"styleDeclaration":{"$ref":"CSSStyleDeclaration()"},"fontSize":12},"styles":{},"events":{"click":"___AllCastleView_inlineComponent2_Label1_click"}},"root":null,"bindings":[{"to":"this.text","expr":"data.hero"}],"error":null}

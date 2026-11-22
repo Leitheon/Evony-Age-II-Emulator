@@ -1,0 +1,25 @@
+{
+  "name": "evony-client-js",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A JavaScript client for the Evony local server: React for the windows, PixiJS (WebGL) for the city and map. Art, data and texts come from the player's own EvonyClient1921.swf and the server's art cache at run time.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "layouts": "node tools/extract-layouts.mjs ../decomp/scripts/scripts src/layouts"
+  },
+  "dependencies": {
+    "opentype.js": "^1.3.4",
+    "pixi.js": "7.4.3",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@vitejs/plugin-react": "4.3.4",
+    "typescript": "5.6.3",
+    "vite": "5.4.11"
+  }
+}

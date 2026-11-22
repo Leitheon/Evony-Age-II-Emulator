@@ -1,0 +1,1 @@
+{"name":"view.castle.MainFrame","base":"mx.containers.Canvas","self":{"props":{"percentWidth":100,"percentHeight":100,"autoLayout":false,"horizontalScrollPolicy":"off","verticalScrollPolicy":"off"},"styles":{},"events":{"creationComplete":"___MainFrame_Canvas1_creationComplete"}},"root":{"type":"mx.containers.Canvas"},"bindings":[],"error":null}

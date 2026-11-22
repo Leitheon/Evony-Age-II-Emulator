@@ -1,0 +1,1 @@
+{"name":"view.module.quest.QuestWin_inlineComponent2","base":"view.module.quest.CommissionTypeLabel","self":{"props":{},"styles":{},"events":{}},"root":null,"bindings":[{"to":"this.type","expr":"data.type"}],"error":null}

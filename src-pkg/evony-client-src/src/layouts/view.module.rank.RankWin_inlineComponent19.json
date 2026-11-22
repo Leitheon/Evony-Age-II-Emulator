@@ -1,0 +1,1 @@
+{"name":"view.module.rank.RankWin_inlineComponent19","base":"mx.controls.Label","self":{"props":{},"styles":{},"events":{}},"root":null,"bindings":[{"to":"this.text","expr":"data.name"},{"to":"this.styleName","expr":"data.isHero == 1 ? TextColorConstants.HERO_STYLE : TextColorConstants.NORMAL_STYLE"}],"error":null}

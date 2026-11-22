@@ -1,0 +1,1 @@
+{"name":"view.module.trainningField.Maneuver_inlineComponent3","base":"mx.controls.Label","self":{"props":{"styleDeclaration":{"$ref":"CSSStyleDeclaration()"},"color":5312268,"fontSize":14},"styles":{},"events":{}},"root":null,"bindings":[{"to":"this.text","expr":"data.name"}],"error":null}

@@ -1,0 +1,1 @@
+{"name":"view.module.friendList.DisappearHeroList_inlineComponent1","base":"mx.controls.Label","self":{"props":{},"styles":{},"events":{}},"root":null,"bindings":[{"to":"this.text","expr":"data.disppeartime"}],"error":null}

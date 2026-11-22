@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Evony battle reports without Flash",
+  "version": "1.2",
+  "description": "Opens Evony battle report links (battle*.evony.com/default.html?logfile/...) in the Evony live client's report page on this PC: CC2's in the CC2 copy (8082), CA7's in the CA7 copy (8083), the rest in 8081.",
+  "permissions": [
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "*://*.evony.com/*"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "reports",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  }
+}

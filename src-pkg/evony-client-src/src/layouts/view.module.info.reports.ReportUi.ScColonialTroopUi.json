@@ -1,0 +1,1 @@
+{"name":"view.module.info.reports.ReportUi.ScColonialTroopUi","base":"mx.containers.Canvas","self":{"props":{},"styles":{},"events":{"creationComplete":"___ScColonialTroopUi_Canvas1_creationComplete"}},"root":{"type":"mx.containers.Canvas","props":{},"children":[{"type":"mx.containers.VBox","id":"troopContainer"}]},"bindings":[],"error":null}

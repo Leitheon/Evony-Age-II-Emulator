@@ -1,0 +1,57 @@
+{
+    "createdBy": "Redirector v3.5.3",
+    "createdAt": "2026-11-04T15:00:00.000Z",
+    "redirects": [
+        {
+            "description": "Evony CC2 battle reports in the CC2 live client (no Flash)",
+            "exampleUrl": "http://battlecc2.evony.com/default.html?logfile/20261120/8b/ef/8befb0acbb5c349fb2ee22a263b6bb85.xml",
+            "exampleResult": "http://127.0.0.1:8082/default.html?logfile/20261120/8b/ef/8befb0acbb5c349fb2ee22a263b6bb85.xml&host=battlecc2.evony.com",
+            "error": null,
+            "includePattern": "^https?://(battlecc2\\.evony\\.com)/default\\.html\\?(logfile/[0-9a-f/]+\\.xml)",
+            "excludePattern": "",
+            "patternDesc": "CC2's battle report links go to the CC2 copy of the live client (start-cc2.bat).",
+            "redirectUrl": "http://127.0.0.1:8082/default.html?$2&host=$1",
+            "patternType": "R",
+            "processMatches": "noProcessing",
+            "disabled": false,
+            "grouped": false,
+            "appliesTo": [
+                "main_frame"
+            ]
+        },
+        {
+            "description": "Evony CA7 battle reports in the CA7 live client (no Flash)",
+            "exampleUrl": "http://battleca7.evony.com/default.html?logfile/20261121/8b/ef/8befb0acbb5c349fb2ee22a263b6bb85.xml",
+            "exampleResult": "http://127.0.0.1:8083/default.html?logfile/20261121/8b/ef/8befb0acbb5c349fb2ee22a263b6bb85.xml&host=battleca7.evony.com",
+            "error": null,
+            "includePattern": "^https?://(battleca7\\.evony\\.com)/default\\.html\\?(logfile/[0-9a-f/]+\\.xml)",
+            "excludePattern": "",
+            "patternDesc": "CA7's battle report links go to the CA7 copy of the live client (start-ca7.bat).",
+            "redirectUrl": "http://127.0.0.1:8083/default.html?$2&host=$1",
+            "patternType": "R",
+            "processMatches": "noProcessing",
+            "disabled": false,
+            "grouped": false,
+            "appliesTo": [
+                "main_frame"
+            ]
+        },
+        {
+            "description": "Evony battle reports in the live client (no Flash)",
+            "exampleUrl": "http://battlena62.evony.com/default.html?logfile/20261104/65/46/654627999753337da5206544ad3e3ad1.xml",
+            "exampleResult": "http://127.0.0.1:8081/default.html?logfile/20261104/65/46/654627999753337da5206544ad3e3ad1.xml&host=battlena62.evony.com",
+            "error": null,
+            "includePattern": "^https?://(battle[a-z0-9]*\\.evony\\.com)/default\\.html\\?(logfile/[0-9a-f/]+\\.xml)",
+            "excludePattern": "",
+            "patternDesc": "Battle report links on battle*.evony.com, which need Flash, go to the Evony live client on this PC.",
+            "redirectUrl": "http://127.0.0.1:8081/default.html?$2&host=$1",
+            "patternType": "R",
+            "processMatches": "noProcessing",
+            "disabled": false,
+            "grouped": false,
+            "appliesTo": [
+                "main_frame"
+            ]
+        }
+    ]
+}

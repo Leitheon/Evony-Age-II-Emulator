@@ -1,0 +1,1 @@
+{"name":"view.module.alliance.oldAlliance.allianceMember.AllianceMemberMc_inlineComponent1","base":"view.ui.TimeLabel","self":{"props":{"styleDeclaration":{"$ref":"CSSStyleDeclaration()"},"fontSize":14,"color":5312268},"styles":{},"events":{}},"root":null,"bindings":[{"to":"this.time","expr":"data.lastLoginTime"}],"error":null}

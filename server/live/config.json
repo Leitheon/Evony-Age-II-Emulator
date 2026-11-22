@@ -1,0 +1,29 @@
+{
+  "mode": "live",
+  "live": {
+    "server": "na62",
+    "host": "216.66.17.168",
+    "port": 443,
+    "name": "Official server",
+    "passwordAsTyped": true,
+    "logMessages": false,
+    "reportHost": "battlena62.evony.com",
+    "botPort": 9444,
+    "captureBattles": true,
+    "record": {
+      "enabled": true,
+      "maxMBPerDay": 4096
+    },
+    "upstream": {
+      "direct": 15,
+      "proxies": []
+    }
+  },
+  "host": "127.0.0.1",
+  "httpPort": 8081,
+  "clientFile": "client/EvonyClient1921.swf",
+  "cacheDir": "cache",
+  "assetCdn": "http://e2.eimg.us",
+  "dataDir": "data",
+  "logLevel": "info"
+}

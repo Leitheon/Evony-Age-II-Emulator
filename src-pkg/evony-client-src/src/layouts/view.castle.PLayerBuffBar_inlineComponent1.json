@@ -1,0 +1,1 @@
+{"name":"view.castle.PLayerBuffBar_inlineComponent1","base":"view.castle.PlayerBuffUI","self":{"props":{},"styles":{},"events":{}},"root":{"type":"view.castle.PlayerBuffUI"},"bindings":[{"to":"this.buffBean","expr":"data"}],"error":null}

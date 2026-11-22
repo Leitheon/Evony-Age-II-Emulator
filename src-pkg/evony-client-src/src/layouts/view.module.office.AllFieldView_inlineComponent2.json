@@ -1,0 +1,1 @@
+{"name":"view.module.office.AllFieldView_inlineComponent2","base":"view.ui.FieldPositionLabel","self":{"props":{"styleDeclaration":{"$ref":"CSSStyleDeclaration()"},"fontSize":12,"color":5312268,"mouseChildren":false},"styles":{},"events":{}},"root":null,"bindings":[{"to":"this.fieldId","expr":"data.id"}],"error":null}

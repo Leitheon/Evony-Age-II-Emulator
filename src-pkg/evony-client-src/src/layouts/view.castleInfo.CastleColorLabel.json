@@ -1,0 +1,1 @@
+{"name":"view.castleInfo.CastleColorLabel","base":"mx.controls.Label","self":{"props":{},"styles":{},"events":{}},"root":null,"bindings":[{"to":"this.styleName","expr":"myStyle"}],"error":null}

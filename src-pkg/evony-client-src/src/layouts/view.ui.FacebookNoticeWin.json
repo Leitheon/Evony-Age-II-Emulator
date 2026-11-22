@@ -1,0 +1,1 @@
+{"name":"view.ui.FacebookNoticeWin","base":"mx.containers.Canvas","self":{"props":{"width":555,"height":250},"styles":{},"events":{}},"root":{"type":"mx.containers.Canvas","props":{"width":555,"height":250}},"bindings":[],"error":null}

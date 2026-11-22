@@ -1,0 +1,14 @@
+# Release zips and unpacked copies (built from this tree by tools/pack.py)
+*.zip
+live-pkg/
+# Nothing from the game: the client SWF, downloaded art, recordings
+server/client/*.swf
+server/cache/
+server/data*/
+*.jsonl
+*.jsonl.gz
+*.pcap
+*.pcapng
+# Build output and dependencies
+node_modules/
+src-pkg/evony-client-src/dist/

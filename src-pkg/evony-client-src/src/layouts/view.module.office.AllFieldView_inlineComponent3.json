@@ -1,0 +1,1 @@
+{"name":"view.module.office.AllFieldView_inlineComponent3","base":"view.module.office.FieldStatusLabel","self":{"props":{"styleDeclaration":{"$ref":"CSSStyleDeclaration()"},"fontSize":12,"color":5312268},"styles":{},"events":{}},"root":null,"bindings":[{"to":"this.myStatus","expr":"data.statu"}],"error":null}

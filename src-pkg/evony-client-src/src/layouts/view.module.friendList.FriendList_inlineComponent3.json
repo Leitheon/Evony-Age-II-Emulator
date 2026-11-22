@@ -1,0 +1,1 @@
+{"name":"view.module.friendList.FriendList_inlineComponent3","base":"mx.controls.Label","self":{"props":{},"styles":{},"events":{}},"root":null,"bindings":[{"to":"this.text","expr":"data.alliance != null ? data.alliance : \"--\""}],"error":null}

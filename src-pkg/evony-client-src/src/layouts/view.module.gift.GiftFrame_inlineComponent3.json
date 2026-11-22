@@ -1,0 +1,1 @@
+{"name":"view.module.gift.GiftFrame_inlineComponent3","base":"mx.controls.Label","self":{"props":{"styleDeclaration":{"$ref":"CSSStyleDeclaration()"},"color":5312268,"fontSize":12,"textDecoration":"underline"},"styles":{},"events":{"click":"___GiftFrame_inlineComponent3_Label1_click"}},"root":null,"bindings":[{"to":"this.text","expr":"data.packageName"}],"error":null}

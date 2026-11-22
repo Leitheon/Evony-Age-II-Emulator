@@ -1,0 +1,1 @@
+{"name":"view.module.info.EnemyInfoDataGrid_inlineComponent5","base":"view.ui.TimeLabel","self":{"props":{},"styles":{},"events":{}},"root":null,"bindings":[{"to":"this.time","expr":"data.reachTime"}],"error":null}

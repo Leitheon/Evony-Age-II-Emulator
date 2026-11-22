@@ -1,0 +1,1 @@
+{"name":"view.module.trainningField.TrainningField_inlineComponent2","base":"view.castleInfo.Heros","self":{"props":{"levColor":"#36a400"},"styles":{},"events":{}},"root":{"type":"view.castleInfo.Heros"},"bindings":[{"to":"this.hero","expr":"data"}],"error":null}

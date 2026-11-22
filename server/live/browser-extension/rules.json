@@ -1,0 +1,50 @@
+[
+  {
+    "id": 2,
+    "priority": 2,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "http://127.0.0.1:8082/default.html?\\2&host=\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?://(battlecc2\\.evony\\.com)/default\\.html\\?(logfile/[0-9a-f/]+\\.xml)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 2,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "http://127.0.0.1:8083/default.html?\\2&host=\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?://(battleca7\\.evony\\.com)/default\\.html\\?(logfile/[0-9a-f/]+\\.xml)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "http://127.0.0.1:8081/default.html?\\2&host=\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?://(battle[a-z0-9]*\\.evony\\.com)/default\\.html\\?(logfile/[0-9a-f/]+\\.xml)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  }
+]

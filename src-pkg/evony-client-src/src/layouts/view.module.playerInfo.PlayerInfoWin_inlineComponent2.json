@@ -1,0 +1,1 @@
+{"name":"view.module.playerInfo.PlayerInfoWin_inlineComponent2","base":"mx.controls.Label","self":{"props":{"styleDeclaration":{"$ref":"CSSStyleDeclaration()"},"fontSize":12,"color":5312268},"styles":{},"events":{"click":"___PlayerInfoWin_inlineComponent2_Label1_click"}},"root":null,"bindings":[{"to":"this.text","expr":"data.location"}],"error":null}

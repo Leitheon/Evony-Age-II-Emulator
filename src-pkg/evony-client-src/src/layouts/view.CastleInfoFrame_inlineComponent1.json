@@ -1,0 +1,1 @@
+{"name":"view.CastleInfoFrame_inlineComponent1","base":"view.castleInfo.Heros","self":{"props":{},"styles":{},"events":{"click":"___CastleInfoFrame_inlineComponent1_Heros1_click"}},"root":{"type":"view.castleInfo.Heros"},"bindings":[{"to":"this.hero","expr":"data"}],"error":null}

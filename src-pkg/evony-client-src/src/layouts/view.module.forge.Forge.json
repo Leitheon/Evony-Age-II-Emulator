@@ -1,0 +1,1 @@
+{"name":"view.module.forge.Forge","base":"view.ui.BaseBuildingWindow","self":{"props":{"percentWidth":100,"percentHeight":100},"styles":{},"events":{}},"root":{"type":"view.ui.BaseBuildingWindow"},"bindings":[],"error":null}

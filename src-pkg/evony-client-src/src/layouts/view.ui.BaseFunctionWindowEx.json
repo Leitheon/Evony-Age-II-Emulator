@@ -1,0 +1,1 @@
+{"name":"view.ui.BaseFunctionWindowEx","base":"view.ui.BaseWindow","self":{"props":{"width":819,"height":550,"horizontalScrollPolicy":"off","verticalScrollPolicy":"off"},"styles":{},"events":{"initialize":"___BaseFunctionWindowEx_BaseWindow1_initialize"}},"root":{"type":"view.ui.BaseWindow","props":{"width":819,"height":550}},"bindings":[],"error":null}

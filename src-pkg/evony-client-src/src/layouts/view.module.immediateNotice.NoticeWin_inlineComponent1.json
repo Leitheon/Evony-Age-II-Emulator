@@ -1,0 +1,1 @@
+{"name":"view.module.immediateNotice.NoticeWin_inlineComponent1","base":"mx.controls.Text","self":{"props":{"styleDeclaration":{"$ref":"CSSStyleDeclaration()"},"textAlign":"left","color":0,"textIndent":10},"styles":{},"events":{}},"root":null,"bindings":[{"to":"this.htmlText","expr":"data.msg"}],"error":null}

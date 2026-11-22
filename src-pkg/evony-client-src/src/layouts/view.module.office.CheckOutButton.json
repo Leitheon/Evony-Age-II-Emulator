@@ -1,0 +1,1 @@
+{"name":"view.module.office.CheckOutButton","base":"mx.controls.Button","self":{"props":{"styleDeclaration":{"$ref":"CSSStyleDeclaration()"},"fontSize":12,"height":25},"styles":{},"events":{}},"root":null,"bindings":[{"to":"this.styleName","expr":"styleType"}],"error":null}

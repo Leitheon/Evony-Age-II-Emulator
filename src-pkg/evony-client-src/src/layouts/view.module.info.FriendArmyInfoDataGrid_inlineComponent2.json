@@ -1,0 +1,1 @@
+{"name":"view.module.info.FriendArmyInfoDataGrid_inlineComponent2","base":"view.module.info.ArmyDirectionLabel","self":{"props":{},"styles":{},"events":{}},"root":null,"bindings":[{"to":"this.direction","expr":"data.direction"}],"error":null}

@@ -1,0 +1,1 @@
+{"name":"view.module.alliance.oldAlliance.allianceManage.allianceExchange.InviteMember_inlineComponent3","base":"view.module.office.CheckOutButton","self":{"props":{},"styles":{},"events":{"click":"___InviteMember_inlineComponent3_CheckOutButton1_click"}},"root":null,"bindings":[{"to":"this.label","expr":"outerDocument.cancelStr"}],"error":null}

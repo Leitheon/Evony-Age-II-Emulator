@@ -1,0 +1,1 @@
+{"name":"view.ui.ConditionTooltip_inlineComponent1","base":"view.ui.ColorLabel","self":{"props":{},"styles":{},"events":{}},"root":null,"bindings":[{"to":"this.text","expr":"data.request"},{"to":"this.styleName","expr":"data.styleName"}],"error":null}

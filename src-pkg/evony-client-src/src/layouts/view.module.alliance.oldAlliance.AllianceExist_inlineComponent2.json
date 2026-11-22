@@ -1,0 +1,1 @@
+{"name":"view.module.alliance.oldAlliance.AllianceExist_inlineComponent2","base":"mx.controls.Label","self":{"props":{},"styles":{},"events":{}},"root":null,"bindings":[{"to":"this.text","expr":"data.memberCount + \"/\" + data.memberLimit"}],"error":null}

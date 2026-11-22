@@ -1,0 +1,1 @@
+{"name":"view.module.info.reports.TroopMoveList_inlineComponent2","base":"view.module.info.ArmyMissionLabel","self":{"props":{},"styles":{},"events":{}},"root":null,"bindings":[{"to":"this.missionType","expr":"data.type"}],"error":null}

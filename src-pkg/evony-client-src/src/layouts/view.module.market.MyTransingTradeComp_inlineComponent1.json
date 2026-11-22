@@ -1,0 +1,1 @@
+{"name":"view.module.market.MyTransingTradeComp_inlineComponent1","base":"view.ui.RemainTimeLabel","self":{"props":{},"styles":{},"events":{}},"root":null,"bindings":[{"to":"this.remainTime","expr":"data.endTime"}],"error":null}

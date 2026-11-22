@@ -1,0 +1,1 @@
+{"name":"view.module.info.reports.TroopMoveList_inlineComponent1","base":"mx.controls.Label","self":{"props":{},"styles":{},"events":{}},"root":null,"bindings":[{"to":"this.text","expr":"parentDocument.setId(data)"}],"error":null}

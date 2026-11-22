@@ -1,0 +1,1 @@
+{"name":"view.module.office.AllConstruction_inlineComponent1","base":"mx.controls.Label","self":{"props":{"styleDeclaration":{"$ref":"CSSStyleDeclaration()"},"textAlign":"center","fontSize":12,"percentWidth":100,"percentHeight":100,"styleName":"tableContent1"},"styles":{},"events":{}},"root":null,"bindings":[{"to":"this.text","expr":"data.typeName"}],"error":null}

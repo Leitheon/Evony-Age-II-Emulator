@@ -1,0 +1,1 @@
+{"name":"view.module.info.PublicReportCanvas_inlineComponent2","base":"view.module.info.ReportStyleLabel","self":{"props":{},"styles":{},"events":{}},"root":null,"bindings":[{"to":"this.text","expr":"data.title"},{"to":"this.myReport","expr":"data"}],"error":null}

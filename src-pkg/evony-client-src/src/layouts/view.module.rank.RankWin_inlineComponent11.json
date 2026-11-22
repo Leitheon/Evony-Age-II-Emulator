@@ -1,0 +1,1 @@
+{"name":"view.module.rank.RankWin_inlineComponent11","base":"mx.controls.Label","self":{"props":{},"styles":{},"events":{}},"root":null,"bindings":[{"to":"this.text","expr":"data.name"},{"to":"this.color","expr":"outerDocument.myStyleName(outerDocument.isExactMatch,data.name,data.rank) ? uint(outerDocument.focusColor) : uint(outerDocument.normalColor)"}],"error":null}

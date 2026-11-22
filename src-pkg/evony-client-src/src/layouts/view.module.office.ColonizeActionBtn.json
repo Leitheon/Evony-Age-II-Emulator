@@ -1,0 +1,1 @@
+{"name":"view.module.office.ColonizeActionBtn","base":"mx.controls.Button","self":{"props":{"styleName":"y165"},"styles":{},"events":{}},"root":null,"bindings":[{"to":"this.toolTip","expr":"this.tooltips + secondToString(spaceTime / 1000)"}],"error":null}

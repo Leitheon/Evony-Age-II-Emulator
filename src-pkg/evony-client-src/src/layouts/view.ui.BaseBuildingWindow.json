@@ -1,0 +1,1 @@
+{"name":"view.ui.BaseBuildingWindow","base":"mx.containers.Canvas","self":{"props":{},"styles":{},"events":{"creationComplete":"___BaseBuildingWindow_Canvas1_creationComplete"}},"root":{"type":"mx.containers.Canvas"},"bindings":[],"error":null}

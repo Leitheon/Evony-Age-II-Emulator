@@ -1,0 +1,1 @@
+{"name":"view.module.mail.MailWin_inlineComponent3","base":"mx.controls.Label","self":{"props":{"styleName":"tableContent1"},"styles":{},"events":{"click":"___MailWin_inlineComponent3_Label1_click"}},"root":null,"bindings":[{"to":"this.text","expr":"data.sender"}],"error":null}

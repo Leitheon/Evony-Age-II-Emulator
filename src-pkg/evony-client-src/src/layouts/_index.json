@@ -1,0 +1,2150 @@
+{
+ "view.AddEmail": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.AllWindows": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.CastleInfoFrame": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.CastleInfoFrame_inlineComponent1": {
+  "base": "view.castleInfo.Heros",
+  "hasLayout": true
+ },
+ "view.ChatFrame": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.CreatPlayerPanel": {
+  "base": "mx.containers.VBox",
+  "hasLayout": true
+ },
+ "view.EventNotice": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.IncreaseProduct": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.LoginPanel": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.MainWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.OffSale": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.PlayerHeadFrame": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.PromotionWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.RandomEventWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ServerItem": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ServerList": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ToolBarFrame": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ViewMessage": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ViewMessage_inlineComponent1": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.WriteMessage": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ZoneInfoTooltip": {
+  "base": "view.ui.BaseTooltip",
+  "hasLayout": true
+ },
+ "view.castle.BaseNewBuildingWin": {
+  "base": "view.ui.BaseFunctionWindow",
+  "hasLayout": true
+ },
+ "view.castle.BuildingInfoWin": {
+  "base": "view.ui.BaseWindow",
+  "hasLayout": true
+ },
+ "view.castle.MainFrame": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castle.MainFramePlayerBuff": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castle.Map": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castle.PLayerBuffBar": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castle.PLayerBuffBar_inlineComponent1": {
+  "base": "view.castle.PlayerBuffUI",
+  "hasLayout": true
+ },
+ "view.castle.PlayerBuffTooltip": {
+  "base": "view.ui.BaseTooltip",
+  "hasLayout": true
+ },
+ "view.castle.PlayerBuffUI": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castle._BottomToolBar": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castle.building.BuildingTooltip": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castle.building.DestrctChoiceWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castle.building.OuterTownHallBuilding": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castle.building.SpaceTooltip": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castle.world.ButtonWithIcon": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castle.world.FieldInfoWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castle.world.PoliciesView": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castle.world.WorldMapToolTip": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castleInfo.CastleColorLabel": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.castleInfo.CityDefence": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castleInfo.GoldBuyResourceWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castleInfo.HeroIconFile": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castleInfo.Heros": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castleList.AllCastleFrame": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castleList.AllCastleFrame_inlineComponent1": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castleList.ArmyInColonie": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castleList.BuildingSituation": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castleList.CastleLogo": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castleList.CastlePercent": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castleList.CastleTooltip": {
+  "base": "view.ui.BaseTooltip",
+  "hasLayout": true
+ },
+ "view.castleList.ColonieAllHeros": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castleList.ColonyAllArmy": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castleList.ColonyInfoWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castleList.ColonyList": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castleList.ColonyList_inlineComponent1": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castleList.ColonyLogo": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castleList.ColonyResourceProduce": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castleList.ResearchSituation": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.castleList.SuzerainInfoTooltip": {
+  "base": "view.ui.BaseTooltip",
+  "hasLayout": true
+ },
+ "view.castleList.SuzerainInfoWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.digiTask": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.doubleBuilding": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.accouter.AccoutContainer": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.accouter.AccouterTooltip": {
+  "base": "view.ui.BaseTooltip",
+  "hasLayout": true
+ },
+ "view.module.accouter.ControlUI": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.accouter.OneSetUI": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.alliance.AllianceWin": {
+  "base": "view.ui.BaseFunctionWindow",
+  "hasLayout": true
+ },
+ "view.module.alliance.newAlliance.BeginAlliance": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.alliance.newAlliance.BeginAlliance_inlineComponent1": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.alliance.newAlliance.CreateWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.alliance.oldAlliance.AllianceExist": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.alliance.oldAlliance.AllianceExist_inlineComponent1": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.alliance.oldAlliance.AllianceExist_inlineComponent2": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.alliance.oldAlliance.allianceEventList.AllianceEventList": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.alliance.oldAlliance.allianceEventList.AllianceEventList_inlineComponent1": {
+  "base": "view.ui.TimeLabel",
+  "hasLayout": false
+ },
+ "view.module.alliance.oldAlliance.allianceList.AllianceInfo": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.alliance.oldAlliance.allianceList.AllianceList": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.alliance.oldAlliance.allianceList.AllianceList_inlineComponent1": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.alliance.oldAlliance.allianceManage.AllianceManageView": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.alliance.oldAlliance.allianceManage.allianceExchange.AllianceSendMail": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.alliance.oldAlliance.allianceManage.allianceExchange.ChangeCovenanter": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.alliance.oldAlliance.allianceManage.allianceExchange.CheckApply": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.alliance.oldAlliance.allianceManage.allianceExchange.CheckApply_inlineComponent1": {
+  "base": "view.ui.TimeLabel",
+  "hasLayout": false
+ },
+ "view.module.alliance.oldAlliance.allianceManage.allianceExchange.CheckApply_inlineComponent2": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.alliance.oldAlliance.allianceManage.allianceExchange.Diplomatic": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.alliance.oldAlliance.allianceManage.allianceExchange.Diplomatic_inlineComponent1": {
+  "base": "view.module.office.CheckOutButton",
+  "hasLayout": false
+ },
+ "view.module.alliance.oldAlliance.allianceManage.allianceExchange.Diplomatic_inlineComponent2": {
+  "base": "view.module.office.CheckOutButton",
+  "hasLayout": false
+ },
+ "view.module.alliance.oldAlliance.allianceManage.allianceExchange.Diplomatic_inlineComponent3": {
+  "base": "view.module.office.CheckOutButton",
+  "hasLayout": false
+ },
+ "view.module.alliance.oldAlliance.allianceManage.allianceExchange.Introduct": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.alliance.oldAlliance.allianceManage.allianceExchange.InviteMember": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.alliance.oldAlliance.allianceManage.allianceExchange.InviteMember_inlineComponent2": {
+  "base": "view.ui.TimeLabel",
+  "hasLayout": false
+ },
+ "view.module.alliance.oldAlliance.allianceManage.allianceExchange.InviteMember_inlineComponent3": {
+  "base": "view.module.office.CheckOutButton",
+  "hasLayout": false
+ },
+ "view.module.alliance.oldAlliance.allianceMember.AllianceMemberInfoShow": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.alliance.oldAlliance.allianceMember.AllianceMemberMc": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.alliance.oldAlliance.allianceMember.AllianceMemberMc_inlineComponent1": {
+  "base": "view.ui.TimeLabel",
+  "hasLayout": false
+ },
+ "view.module.alliance.oldAlliance.allianceMember.AllianceMemberMc_inlineComponent2": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.alliance.oldAlliance.allianceMember.AllianceRetire": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.alliance.oldAlliance.militarySituationList.MilitarySituationList": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.alliance.oldAlliance.militarySituationList.MilitarySituationList_inlineComponent1": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.barrack.ArmyInfoTooltip": {
+  "base": "view.ui.BaseTooltip",
+  "hasLayout": true
+ },
+ "view.module.barrack.Barrack": {
+  "base": "view.ui.BaseBuildingWindow",
+  "hasLayout": true
+ },
+ "view.module.barrack.SWDisband": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.barrack.SWEnlist": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.barrack.SWProduceUI": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.barrack.SWTypeUI": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.embassy.Embassy": {
+  "base": "view.ui.BaseBuildingWindow",
+  "hasLayout": true
+ },
+ "view.module.embassy.Embassy_inlineComponent1": {
+  "base": "view.ui.TimeLabel",
+  "hasLayout": false
+ },
+ "view.module.embassy.Embassy_inlineComponent2": {
+  "base": "view.ui.TimeStay",
+  "hasLayout": false
+ },
+ "view.module.embassy.Embassy_inlineComponent3": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.forge.Forge": {
+  "base": "view.ui.BaseBuildingWindow",
+  "hasLayout": true
+ },
+ "view.module.forge.StoneTooltip": {
+  "base": "view.ui.BaseTooltip",
+  "hasLayout": true
+ },
+ "view.module.friendList.DisappearHeroList": {
+  "base": "view.ui.BaseFunctionWindowEx",
+  "hasLayout": true
+ },
+ "view.module.friendList.DisappearHeroList_inlineComponent1": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.friendList.DisappearHeroList_inlineComponent2": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.friendList.FriendList": {
+  "base": "view.ui.BaseFunctionWindowEx",
+  "hasLayout": true
+ },
+ "view.module.friendList.FriendList_inlineComponent1": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.friendList.FriendList_inlineComponent2": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.friendList.FriendList_inlineComponent3": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.friendList.FriendList_inlineComponent4": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.friendList.FunctionUI": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.friendList.UserInputUI": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.gift.GiftFrame": {
+  "base": "view.ui.BaseFunctionWindow",
+  "hasLayout": true
+ },
+ "view.module.gift.GiftFrame_inlineComponent1": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.gift.GiftFrame_inlineComponent2": {
+  "base": "view.module.gift.packageStatusLabel",
+  "hasLayout": false
+ },
+ "view.module.gift.GiftFrame_inlineComponent3": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.gift.GiftFrame_inlineComponent4": {
+  "base": "view.module.gift.packageStatusLabel",
+  "hasLayout": false
+ },
+ "view.module.gift.PackageContent": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.guide.AwardWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.guide.GuideArrow": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.guide.SaveGameStep1Win": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.guide.SaveGameStep2Win": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.guide.guideLady": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.herosMansion.AwardHero": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.herosMansion.AwardHero_inlineComponent1": {
+  "base": "view.ui.TimeLabel",
+  "hasLayout": false
+ },
+ "view.module.herosMansion.AwardJewelry": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.herosMansion.CastleChief": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.herosMansion.HeroChangeName": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.herosMansion.HeroDescribeWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.herosMansion.HeroProperties": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.herosMansion.HeroProperties_inlineComponent1": {
+  "base": "view.module.herosMansion.HeroLabel",
+  "hasLayout": false
+ },
+ "view.module.herosMansion.HerosMansion": {
+  "base": "view.ui.BaseBuildingWindow",
+  "hasLayout": true
+ },
+ "view.module.herosMansion.HerosMansion_inlineComponent1": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.herosMansion.HerosMansion_inlineComponent2": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.herosMansion.HerosMansion_inlineComponent3": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.herosMansion.HerosMansion_inlineComponent4": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.herosMansion.HerosMansion_inlineComponent5": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.herosMansion.HerosMansion_inlineComponent6": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.herosMansion.HerosMansion_inlineComponent7": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.herosMansion.HerosMansion_inlineComponent8": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.herosMansion.HerosMansion_inlineComponent9": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.herosMansion.UseGoodItemStatus": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.herosMansion.UseGoodItemStatus_inlineComponent1": {
+  "base": "view.ui.TimeLabel",
+  "hasLayout": false
+ },
+ "view.module.immediateNotice.DayMessageRss": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.immediateNotice.NoticeWin": {
+  "base": "view.ui.BaseFunctionWindow",
+  "hasLayout": true
+ },
+ "view.module.immediateNotice.NoticeWin_inlineComponent1": {
+  "base": "mx.controls.Text",
+  "hasLayout": false
+ },
+ "view.module.info.ArmyInfoDataGrid": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.ArmyInfoDataGrid_inlineComponent1": {
+  "base": "view.module.info.ArmyMissionLabel",
+  "hasLayout": false
+ },
+ "view.module.info.ArmyInfoDataGrid_inlineComponent2": {
+  "base": "view.module.info.ArmyDirectionLabel",
+  "hasLayout": false
+ },
+ "view.module.info.ArmyInfoDataGrid_inlineComponent3": {
+  "base": "view.ui.TargetPositionLabel",
+  "hasLayout": false
+ },
+ "view.module.info.ArmyInfoDataGrid_inlineComponent4": {
+  "base": "view.ui.TargetPositionLabel",
+  "hasLayout": false
+ },
+ "view.module.info.ArmyInfoDataGrid_inlineComponent5": {
+  "base": "view.ui.TimeLabel",
+  "hasLayout": false
+ },
+ "view.module.info.ArmyInfoDataGrid_inlineComponent6": {
+  "base": "view.ui.RemainTimeLabel",
+  "hasLayout": false
+ },
+ "view.module.info.ArmyInfoDataGrid_inlineComponent7": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.info.EnemyInfoDataGrid": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.EnemyInfoDataGrid_inlineComponent1": {
+  "base": "mx.containers.VBox",
+  "hasLayout": true
+ },
+ "view.module.info.EnemyInfoDataGrid_inlineComponent2": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.info.EnemyInfoDataGrid_inlineComponent3": {
+  "base": "view.ui.TargetPositionLabel",
+  "hasLayout": false
+ },
+ "view.module.info.EnemyInfoDataGrid_inlineComponent4": {
+  "base": "view.ui.TargetPositionLabel",
+  "hasLayout": false
+ },
+ "view.module.info.EnemyInfoDataGrid_inlineComponent5": {
+  "base": "view.ui.TimeLabel",
+  "hasLayout": false
+ },
+ "view.module.info.EnemyInfoDataGrid_inlineComponent6": {
+  "base": "view.ui.RemainTimeLabel",
+  "hasLayout": false
+ },
+ "view.module.info.EnemyInfoDataGrid_inlineComponent7": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.info.FriendArmyInfoDataGrid": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.FriendArmyInfoDataGrid_inlineComponent1": {
+  "base": "view.module.info.ArmyMissionLabel",
+  "hasLayout": false
+ },
+ "view.module.info.FriendArmyInfoDataGrid_inlineComponent2": {
+  "base": "view.module.info.ArmyDirectionLabel",
+  "hasLayout": false
+ },
+ "view.module.info.FriendArmyInfoDataGrid_inlineComponent3": {
+  "base": "view.ui.TargetPositionLabel",
+  "hasLayout": false
+ },
+ "view.module.info.FriendArmyInfoDataGrid_inlineComponent4": {
+  "base": "view.ui.TargetPositionLabel",
+  "hasLayout": false
+ },
+ "view.module.info.FriendArmyInfoDataGrid_inlineComponent5": {
+  "base": "view.ui.TimeLabel",
+  "hasLayout": false
+ },
+ "view.module.info.FriendArmyInfoDataGrid_inlineComponent6": {
+  "base": "view.ui.RemainTimeLabel",
+  "hasLayout": false
+ },
+ "view.module.info.FriendArmyInfoDataGrid_inlineComponent7": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.info.InfoWin": {
+  "base": "view.ui.BaseFunctionWindowEx",
+  "hasLayout": true
+ },
+ "view.module.info.PublicReportCanvas": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.PublicReportCanvas_inlineComponent1": {
+  "base": "mx.containers.VBox",
+  "hasLayout": true
+ },
+ "view.module.info.PublicReportCanvas_inlineComponent2": {
+  "base": "view.module.info.ReportStyleLabel",
+  "hasLayout": false
+ },
+ "view.module.info.PublicReportCanvas_inlineComponent3": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.info.PublicReportCanvas_inlineComponent4": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.info.PublicReportCanvas_inlineComponent5": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.info.PublicReportDetail": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.ReportStyleLabel": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.info.infoWin.ArmyDetailsWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.infoWin.ArmyInfoWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.AbandonmentReport": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.BattleReportDetail": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.DeclareWarReportDetail": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.HeroEscapeReportDetail": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.ImpositionReport": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.PolicyReportDetail": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.ReportUi.AutoHealReportDetail": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.ReportUi.BattleBackTroop": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.ReportUi.BattleTreasureConteiner": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.ReportUi.BattleTroopUi": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.ReportUi.DifferentTypeUi": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.ReportUi.GetTreasure": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.info.reports.ReportUi.LootResourceUi": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.ReportUi.LoseHeroUi": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.ReportUi.LoseHeroUnitUi": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.ReportUi.LostTroopUI": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.ReportUi.ScBuilding": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.ReportUi.ScBuildingUi": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.ReportUi.ScColonialTroopItem": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.ReportUi.ScColonialTroopUi": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.ReportUi.ScFortificationUi": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.ReportUi.ScResource": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.ReportUi.ScTeachUi": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.ReportUi.ScTroopUi": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.ReportUi.ScoutInfoUi": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.ReportUi.ScoutResults": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.ReportUi.TroopInfoUi": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.ReportUi.TroopUi": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.RobReportDetail": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.ScoutBattleReportDetail": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.ScoutReportDetail": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.SowDiscordReportDetail": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.TradeReportDetail": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.TroopDieReportDetail": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.TroopMoveList": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.TroopMoveList_inlineComponent1": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.info.reports.TroopMoveList_inlineComponent2": {
+  "base": "view.module.info.ArmyMissionLabel",
+  "hasLayout": false
+ },
+ "view.module.info.reports.TroopMoveList_inlineComponent3": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.info.reports.TroopMovementDetail": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.UprisingReportDetail": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.info.reports.UprisingWarReport": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.mail.MailWin": {
+  "base": "view.ui.BaseFunctionWindowEx",
+  "hasLayout": true
+ },
+ "view.module.mail.MailWin_inlineComponent1": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.mail.MailWin_inlineComponent2": {
+  "base": "view.module.mail.LabelStyle",
+  "hasLayout": false
+ },
+ "view.module.mail.MailWin_inlineComponent3": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.market.CancelBtn": {
+  "base": "mx.controls.Button",
+  "hasLayout": false
+ },
+ "view.module.market.Market": {
+  "base": "view.ui.BaseBuildingWindow",
+  "hasLayout": true
+ },
+ "view.module.market.Market_inlineComponent1": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.market.Market_inlineComponent2": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.market.Market_inlineComponent3": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.market.Market_inlineComponent4": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.market.Market_inlineComponent5": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.market.Market_inlineComponent6": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.market.MyTradeComp": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.market.MyTradeComp_inlineComponent1": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.market.MyTransingTradeComp": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.market.MyTransingTradeComp_inlineComponent1": {
+  "base": "view.ui.RemainTimeLabel",
+  "hasLayout": false
+ },
+ "view.module.market.MyTransingTradeComp_inlineComponent2": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.market.NewTradeWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.market.PresentationTooltip": {
+  "base": "view.ui.BaseTooltip",
+  "hasLayout": true
+ },
+ "view.module.market.SpeedUpBtn": {
+  "base": "mx.controls.Button",
+  "hasLayout": false
+ },
+ "view.module.market.Wallet": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.market.WalletShowAll": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.office.AbondonColonyItemWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.office.AdjustmentCess": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.office.AllCastleView": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.office.AllCastleView_inlineComponent1": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.office.AllCastleView_inlineComponent2": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.office.AllCastleView_inlineComponent3": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.office.AllConstruction": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.office.AllConstruction_inlineComponent1": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.office.AllConstruction_inlineComponent2": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.office.AllFieldView": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.office.AllFieldView_inlineComponent1": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.office.AllFieldView_inlineComponent2": {
+  "base": "view.ui.FieldPositionLabel",
+  "hasLayout": false
+ },
+ "view.module.office.AllFieldView_inlineComponent3": {
+  "base": "view.module.office.FieldStatusLabel",
+  "hasLayout": false
+ },
+ "view.module.office.AllFieldView_inlineComponent4": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.office.CheckOutButton": {
+  "base": "mx.controls.Button",
+  "hasLayout": false
+ },
+ "view.module.office.CollectionMaterialsView": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.office.ColonizeActionBtn": {
+  "base": "mx.controls.Button",
+  "hasLayout": false
+ },
+ "view.module.office.ColonizeTroopItem": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.office.ColonyAbandonUI": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.office.CurFieldView": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.office.CurFieldView_inlineComponent1": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.office.GiveupCastle": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.office.ModifyCastleNameView": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.office.Office": {
+  "base": "view.ui.BaseBuildingWindow",
+  "hasLayout": true
+ },
+ "view.module.office.PacifyPeopleView": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.office.ResourceProduce": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.office.production.ResourceProduction": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.AccountProtectionWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.ApplySecurityCode": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.AwardContainer": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.AwardShowWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.CancelSecurityCode": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.DesignatedMoveCityWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.DesignatedMoveCityWin2": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.FlagChangeWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.FoodTooltip": {
+  "base": "view.ui.BaseTooltip",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.GoldTooltip": {
+  "base": "view.ui.BaseTooltip",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.GoodContainer": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.HeroSelect": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.MoveCityWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.MyTreasure": {
+  "base": "view.ui.BaseFunctionWindow",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.NameChangeWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.PlayerFaceSelect": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.PlayerInfoWin": {
+  "base": "view.ui.BaseFunctionWindowEx",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.PlayerInfoWin_inlineComponent1": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.playerInfo.PlayerInfoWin_inlineComponent2": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.playerInfo.PlayerInfoWin_inlineComponent3": {
+  "base": "mx.containers.VBox",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.PopulationTooltip": {
+  "base": "view.ui.BaseTooltip",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.ResourceTooltip": {
+  "base": "view.ui.BaseTooltip",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.SecurityCodeNotice": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.SetSecurity": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.SetSecurityCode": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.StageChangeWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.StopWar": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.SupportTooltip": {
+  "base": "view.ui.BaseTooltip",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.TruceChangeWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.UnlockSecurityCode": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.playerInfo.UseGoodWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.quest.AddArmyWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.quest.QuestAmryInfo": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.quest.QuestAmryInfo_inlineComponent1": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.quest.QuestBtnTooltip": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.quest.QuestWin": {
+  "base": "view.ui.BaseFunctionWindowEx",
+  "hasLayout": true
+ },
+ "view.module.quest.QuestWin_inlineComponent1": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.quest.QuestWin_inlineComponent2": {
+  "base": "view.module.quest.CommissionTypeLabel",
+  "hasLayout": false
+ },
+ "view.module.quest.QuestWin_inlineComponent3": {
+  "base": "view.ui.RemainTimeLabel",
+  "hasLayout": false
+ },
+ "view.module.quest.QuestWin_inlineComponent4": {
+  "base": "view.module.quest.CommissionTypeLabel",
+  "hasLayout": false
+ },
+ "view.module.quest.QuestWin_inlineComponent5": {
+  "base": "view.ui.RemainTimeLabel",
+  "hasLayout": false
+ },
+ "view.module.quest.QuestWin_inlineComponent6": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.quest.QuestWin_inlineComponent7": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.quest.QuestWin_inlineComponent8": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.rank.AllianceInfo": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.rank.HallFbNotice": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.rank.PlayerInfo": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.rank.PrestigeRank": {
+  "base": "view.ui.BaseWindow",
+  "hasLayout": true
+ },
+ "view.module.rank.PrestigeRank_inlineComponent1": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.rank.PrestigeRank_inlineComponent2": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.rank.PrestigeRank_inlineComponent3": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.rank.RankWin": {
+  "base": "view.ui.BaseFunctionWindowEx",
+  "hasLayout": true
+ },
+ "view.module.rank.RankWin_inlineComponent1": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.RankWin_inlineComponent10": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.RankWin_inlineComponent11": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.RankWin_inlineComponent12": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.RankWin_inlineComponent13": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.RankWin_inlineComponent14": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.RankWin_inlineComponent15": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.RankWin_inlineComponent16": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.RankWin_inlineComponent17": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.rank.RankWin_inlineComponent18": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.RankWin_inlineComponent19": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.RankWin_inlineComponent2": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.RankWin_inlineComponent20": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.RankWin_inlineComponent21": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.RankWin_inlineComponent22": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.RankWin_inlineComponent23": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.RankWin_inlineComponent24": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.RankWin_inlineComponent25": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.RankWin_inlineComponent26": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.RankWin_inlineComponent27": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.RankWin_inlineComponent28": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.RankWin_inlineComponent29": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.RankWin_inlineComponent3": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.RankWin_inlineComponent30": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.RankWin_inlineComponent4": {
+  "base": "view.module.rank.DgRendererLabel",
+  "hasLayout": false
+ },
+ "view.module.rank.RankWin_inlineComponent5": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.RankWin_inlineComponent6": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.RankWin_inlineComponent7": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.RankWin_inlineComponent8": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.RankWin_inlineComponent9": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.rank.VoteCurWin": {
+  "base": "view.ui.BaseFunctionWindowEx",
+  "hasLayout": true
+ },
+ "view.module.rank.VoteCurWin_inlineComponent1": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VoteCurWin_inlineComponent2": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VoteCurWin_inlineComponent3": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VoteCurWin_inlineComponent4": {
+  "base": "view.module.rank.DgRendererLabel",
+  "hasLayout": false
+ },
+ "view.module.rank.VoteCurWin_inlineComponent5": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VoteCurWin_inlineComponent6": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VoteCurWin_inlineComponent7": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VoteCurWin_inlineComponent8": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VoteCurWin_inlineComponent9": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VoteHisWin": {
+  "base": "view.ui.BaseFunctionWindowEx",
+  "hasLayout": true
+ },
+ "view.module.rank.VoteHisWin_inlineComponent1": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VoteHisWin_inlineComponent2": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VoteHisWin_inlineComponent3": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VoteHisWin_inlineComponent4": {
+  "base": "view.module.rank.DgRendererLabel",
+  "hasLayout": false
+ },
+ "view.module.rank.VoteHisWin_inlineComponent5": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VoteHisWin_inlineComponent6": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VoteHisWin_inlineComponent7": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VoteHisWin_inlineComponent8": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VoteHisWin_inlineComponent9": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin": {
+  "base": "view.ui.BaseFunctionWindowEx",
+  "hasLayout": true
+ },
+ "view.module.rank.VotePreWin_inlineComponent1": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin_inlineComponent10": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin_inlineComponent11": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin_inlineComponent12": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin_inlineComponent13": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin_inlineComponent14": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin_inlineComponent15": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin_inlineComponent16": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin_inlineComponent17": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.rank.VotePreWin_inlineComponent18": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin_inlineComponent19": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin_inlineComponent2": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin_inlineComponent20": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin_inlineComponent21": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin_inlineComponent22": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin_inlineComponent23": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin_inlineComponent24": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin_inlineComponent25": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin_inlineComponent26": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin_inlineComponent27": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin_inlineComponent28": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin_inlineComponent29": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin_inlineComponent3": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin_inlineComponent30": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin_inlineComponent4": {
+  "base": "view.module.rank.DgRendererLabel",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin_inlineComponent5": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin_inlineComponent6": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin_inlineComponent7": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin_inlineComponent8": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VotePreWin_inlineComponent9": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VoteWin": {
+  "base": "view.ui.BaseFunctionWindowEx",
+  "hasLayout": true
+ },
+ "view.module.rank.VoteWin_inlineComponent1": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VoteWin_inlineComponent2": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VoteWin_inlineComponent3": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VoteWin_inlineComponent4": {
+  "base": "view.module.rank.DgRendererLabel",
+  "hasLayout": false
+ },
+ "view.module.rank.VoteWin_inlineComponent5": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VoteWin_inlineComponent6": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VoteWin_inlineComponent7": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VoteWin_inlineComponent8": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.rank.VoteWin_inlineComponent9": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.rank.cj": {
+  "base": "view.ui.BaseWindow",
+  "hasLayout": true
+ },
+ "view.module.rank.cj_inlineComponent1": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.rank.cj_inlineComponent2": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.shop.BuyWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.shop.FillGift": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.shop.Rules": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.shop.ShopWin": {
+  "base": "view.ui.BaseFunctionWindowEx",
+  "hasLayout": true
+ },
+ "view.module.shop.TreasureTooltip": {
+  "base": "view.ui.BaseTooltip",
+  "hasLayout": true
+ },
+ "view.module.shop.Turntable": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.shop.TurntableRank": {
+  "base": "view.ui.BaseFunctionWindow",
+  "hasLayout": true
+ },
+ "view.module.shop.TurntableRank_inlineComponent1": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.shop.TurntableRank_inlineComponent2": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.shop.TurntableRank_inlineComponent3": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.shop.TurntableRank_inlineComponent4": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.shop.WareContainer": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.tavern.HireHero": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.tavern.Tavern": {
+  "base": "view.ui.BaseBuildingWindow",
+  "hasLayout": true
+ },
+ "view.module.tavern.TavernNewsWin": {
+  "base": "view.ui.BaseFunctionWindow",
+  "hasLayout": true
+ },
+ "view.module.tavern.TavernNewsWin_inlineComponent1": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.tavern.TavernNewsWin_inlineComponent2": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.tavern.Tavern_inlineComponent1": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.tavern.Tavern_inlineComponent2": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.technology.TechItemUI": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.technology.TechReseachingUI": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.technology.Technology": {
+  "base": "view.ui.BaseBuildingWindow",
+  "hasLayout": true
+ },
+ "view.module.trainningField.HospitalWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.trainningField.Maneuver": {
+  "base": "view.ui.BaseFunctionWindow",
+  "hasLayout": true
+ },
+ "view.module.trainningField.Maneuver_inlineComponent1": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.trainningField.Maneuver_inlineComponent2": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.trainningField.Maneuver_inlineComponent3": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.trainningField.Maneuver_inlineComponent4": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.trainningField.NewArmyWin": {
+  "base": "view.ui.BaseFunctionWindow",
+  "hasLayout": true
+ },
+ "view.module.trainningField.ResourceInput": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.trainningField.StowLists": {
+  "base": "view.ui.BaseFunctionWindow",
+  "hasLayout": true
+ },
+ "view.module.trainningField.StowLists_inlineComponent1": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.trainningField.StowLists_inlineComponent2": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.trainningField.StowLists_inlineComponent4": {
+  "base": "mx.containers.HBox",
+  "hasLayout": true
+ },
+ "view.module.trainningField.StowLists_inlineComponent5": {
+  "base": "mx.controls.Label",
+  "hasLayout": false
+ },
+ "view.module.trainningField.TrainningField": {
+  "base": "view.ui.BaseBuildingWindow",
+  "hasLayout": true
+ },
+ "view.module.trainningField.TrainningField_inlineComponent1": {
+  "base": "mx.controls.Image",
+  "hasLayout": false
+ },
+ "view.module.trainningField.TrainningField_inlineComponent2": {
+  "base": "view.castleInfo.Heros",
+  "hasLayout": true
+ },
+ "view.module.trainningField.TroopInput": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.trainningField.TroopTypeUI": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.wall.CastleDefDemolition": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.wall.CastleDefProduce": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.wall.CastleDefProduceUI": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.wall.CastleDefTypeUI": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.wall.Wall": {
+  "base": "view.ui.BaseBuildingWindow",
+  "hasLayout": true
+ },
+ "view.module.warehouse.WareHouse": {
+  "base": "view.ui.BaseBuildingWindow",
+  "hasLayout": true
+ },
+ "view.module.workshop.EquipStarWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.workshop.EquipmentTechItemUI": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.module.workshop.Workshop": {
+  "base": "view.ui.BaseBuildingWindow",
+  "hasLayout": true
+ },
+ "view.newUI.MapPos": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.questWizard.Questwizard": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.AccomplishBuffItem": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.AddFavoriteWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.AddFundWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.AlertWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.AlertWinCost": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.AlertWinEx": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.AmountInputUI": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.ArmyMovementBar": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.AskForHelpUI": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.BackgroundProgressBar": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.BaseBuildingWindow": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.BaseFunctionWindow": {
+  "base": "view.ui.BaseWindow",
+  "hasLayout": true
+ },
+ "view.ui.BaseFunctionWindowEx": {
+  "base": "view.ui.BaseWindow",
+  "hasLayout": true
+ },
+ "view.ui.BuildingBar": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.BuildingDescribeTooltip": {
+  "base": "view.ui.BaseTooltip",
+  "hasLayout": true
+ },
+ "view.ui.BuildingType": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.CallPrivaterWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.CancelToolTip": {
+  "base": "view.ui.BaseTooltip",
+  "hasLayout": true
+ },
+ "view.ui.CastleBuildTip": {
+  "base": "view.ui.BaseTooltip",
+  "hasLayout": true
+ },
+ "view.ui.ColonyBar": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.ConditionTooltip": {
+  "base": "view.ui.BaseTooltip",
+  "hasLayout": true
+ },
+ "view.ui.ConditionTooltip_inlineComponent1": {
+  "base": "view.ui.ColorLabel",
+  "hasLayout": false
+ },
+ "view.ui.ConditionTooltip_inlineComponent2": {
+  "base": "view.ui.ColorLabel",
+  "hasLayout": false
+ },
+ "view.ui.CoordinatesUI": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.CreatPlayerMap": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.DemandProgressBar": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.DescribeTooltip": {
+  "base": "view.ui.BaseTooltip",
+  "hasLayout": true
+ },
+ "view.ui.EffortFinishWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.EquipConditionTooltip": {
+  "base": "view.ui.BaseTooltip",
+  "hasLayout": true
+ },
+ "view.ui.EquipConditionTooltip_inlineComponent1": {
+  "base": "view.ui.ColorLabel",
+  "hasLayout": false
+ },
+ "view.ui.FacebookNoticeWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.FacebookToolBar": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.FacebookToolBar_inlineComponent1": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.FbBarTooltip": {
+  "base": "view.ui.BaseTooltip",
+  "hasLayout": true
+ },
+ "view.ui.FlagSelectWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.GameOptionsWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.HolidayTips": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.ItemUI": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.MedalUI": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.MercenaryBar": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.NeighborInfo": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.NumberRegulate": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.OtherPlayerHero": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.OtherPlayerHeroItem": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.QuitGameWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.RegisterInfoWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.ReportPlayerWin": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.ServerTimeTooltip": {
+  "base": "view.ui.BaseTooltip",
+  "hasLayout": true
+ },
+ "view.ui.SpeedupItemSelector": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.TechnologyBar": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.TimeUITip": {
+  "base": "view.ui.BaseTooltip",
+  "hasLayout": true
+ },
+ "view.ui.UICallEscape": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.UICallEscape_inlineComponent1": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.UIEscapeCamp": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.WarDeclarationsBar": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.WinTitle": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "view.ui.help": {
+  "base": "view.ui.BaseWindow",
+  "hasLayout": true
+ },
+ "view.ui.help_inlineComponent1": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ },
+ "controls.MyWindow": {
+  "base": "mx.containers.Canvas",
+  "hasLayout": true
+ }
+}

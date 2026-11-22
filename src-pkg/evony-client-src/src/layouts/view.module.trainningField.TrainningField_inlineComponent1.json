@@ -1,0 +1,1 @@
+{"name":"view.module.trainningField.TrainningField_inlineComponent1","base":"mx.controls.Image","self":{"props":{"styleDeclaration":{"$ref":"CSSStyleDeclaration()"},"horizontalAlign":"center","verticalAlign":"middle"},"styles":{},"events":{}},"root":null,"bindings":[{"to":"this.source","expr":"data.logoUrl"}],"error":null}

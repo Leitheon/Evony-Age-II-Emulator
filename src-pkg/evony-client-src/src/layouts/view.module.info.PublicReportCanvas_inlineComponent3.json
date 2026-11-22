@@ -1,0 +1,1 @@
+{"name":"view.module.info.PublicReportCanvas_inlineComponent3","base":"mx.controls.Label","self":{"props":{"styleDeclaration":{"$ref":"CSSStyleDeclaration()"},"fontFamily":"Verdana","paddingLeft":2,"paddingRight":2},"styles":{},"events":{}},"root":null,"bindings":[{"to":"this.text","expr":"data.startPos"}],"error":null}

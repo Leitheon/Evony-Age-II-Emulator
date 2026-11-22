@@ -1,0 +1,1 @@
+{"name":"view.module.market.SpeedUpBtn","base":"mx.controls.Button","self":{"props":{},"styles":{},"events":{}},"root":null,"bindings":[{"to":"this.styleName","expr":"this.styleType"}],"error":null}

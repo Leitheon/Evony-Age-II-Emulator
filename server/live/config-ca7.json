@@ -1,0 +1,30 @@
+{
+  "mode": "live",
+  "live": {
+    "server": "ca7",
+    "host": "",
+    "port": 443,
+    "lookupRequired": true,
+    "name": "CA7",
+    "passwordAsTyped": true,
+    "logMessages": false,
+    "reportHost": "battleca7.evony.com",
+    "botPort": 9446,
+    "captureBattles": true,
+    "record": {
+      "enabled": true,
+      "maxMBPerDay": 20480
+    },
+    "upstream": {
+      "direct": 15,
+      "proxies": []
+    }
+  },
+  "host": "127.0.0.1",
+  "httpPort": 8083,
+  "clientFile": "client/EvonyClient1921.swf",
+  "cacheDir": "cache",
+  "assetCdn": "http://e2.eimg.us",
+  "dataDir": "data-ca7",
+  "logLevel": "info"
+}

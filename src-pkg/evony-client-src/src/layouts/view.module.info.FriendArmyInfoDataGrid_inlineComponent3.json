@@ -1,0 +1,1 @@
+{"name":"view.module.info.FriendArmyInfoDataGrid_inlineComponent3","base":"view.ui.TargetPositionLabel","self":{"props":{"styleDeclaration":{"$ref":"CSSStyleDeclaration()"},"fontFamily":"Verdana","paddingLeft":2,"paddingRight":2,"type":"start"},"styles":{},"events":{}},"root":null,"bindings":[{"to":"this.fieldOb","expr":"data"}],"error":null}

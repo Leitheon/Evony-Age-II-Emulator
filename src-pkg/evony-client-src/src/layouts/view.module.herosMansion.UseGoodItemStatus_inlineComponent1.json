@@ -1,0 +1,1 @@
+{"name":"view.module.herosMansion.UseGoodItemStatus_inlineComponent1","base":"view.ui.TimeLabel","self":{"props":{},"styles":{},"events":{}},"root":null,"bindings":[{"to":"this.time","expr":"data.endTime"}],"error":null}
