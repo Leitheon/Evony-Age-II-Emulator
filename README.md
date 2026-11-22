@@ -4,7 +4,7 @@
   live client's own files: its settings, start files and the browser extension for battle report links).
 - `src-pkg/evony-client-src/` - the browser client (TypeScript); its build goes to `server/public/play`.
 - `roboevony-local/` - RoboEvony for Age II 1.60, patched to take an address as its Server (to log in through the
-  live client). To be added.
+  live client). See its README-LOCAL.txt.
 
 Branches:
 
