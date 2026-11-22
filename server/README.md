@@ -11,14 +11,15 @@ Evony's CDN on demand and cached in `cache/`, the same way your browser cache ho
 ## The mod (this branch)
 
 `src/data/mod-rules.json` holds the mod's rules, merged over the faithful defaults (the tests leave it out with
-`EVONY_FAITHFUL=1`, so they check the faithful game, plus the mod's own sheet).
+`EVONY_FAITHFUL=1`, so they check the faithful game, plus the mod's own hero sheet if it names one). It is empty for
+now, so the mod plays as the faithful game; the historic heroes are the live game's.
 
-- **Historic heroes**: Fox's list, `src/data/historic-heroes-mod.csv` (1046 heroes, his stats and biographies), is
-  the whole roster; client heroes not on it don't appear. 581 are client heroes and keep the client's portrait
-  (some under a new name: Taizu of Song is the client's Emperor Taizu, 203). 465 are new, IDs 1001 to 1465, and
-  have no portrait yet: `docs/mod-heroes-without-art.csv` lists them. A portrait goes in
-  `public/images/icon/hero/<ID>.png`, which the server serves before the cache and the CDN; until then the client
-  shows no picture for that hero.
+- **A hero list of the mod's own** (to come): put it in `src/data/` as a CSV with the columns
+  `ID,Name,Politics,Attack,Intelligence,Leadership,Sex,Bio` (Sex `M` or `F`; an empty Bio keeps the client's) and
+  name it in `mod-rules.json`: `{"historicHeroes":{"sheet":"historic-heroes-mod.csv","sheetDefines":true}}`. With
+  `sheetDefines` the sheet is the whole roster. A client hero keeps its ID (`hero.taskitem.<ID>`) and its portrait;
+  a new one takes an ID from 1001 up, and its portrait goes in `public/images/icon/hero/<ID>.png`, which the server
+  serves before the cache and the CDN.
 
 ## What works (milestone 3.128)
 
