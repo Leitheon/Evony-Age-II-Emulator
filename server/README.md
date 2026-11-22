@@ -15,11 +15,12 @@ Evony's CDN on demand and cached in `cache/`, the same way your browser cache ho
 now, so the mod plays as the faithful game; the historic heroes are the live game's.
 
 - **A hero list of the mod's own** (to come): put it in `src/data/` as a CSV with the columns
-  `ID,Name,Politics,Attack,Intelligence,Leadership,Sex,Bio` (Sex `M` or `F`; an empty Bio keeps the client's) and
-  name it in `mod-rules.json`: `{"historicHeroes":{"sheet":"historic-heroes-mod.csv","sheetDefines":true}}`. With
+  `ID,Name,Politics,Attack,Intelligence,Leadership,Bio` (an empty Bio keeps the client's) and name it in
+  `mod-rules.json`: `{"historicHeroes":{"sheet":"historic-heroes-mod.csv","sheetDefines":true}}`. With
   `sheetDefines` the sheet is the whole roster. A client hero keeps its ID (`hero.taskitem.<ID>`) and its portrait;
   a new one takes an ID from 1001 up, and its portrait goes in `public/images/icon/hero/<ID>.png`, which the server
-  serves before the cache and the CDN.
+  serves before the cache and the CDN. A hero's sex is worked out from the name, as for the live heroes; the client
+  only uses it to pick the man or woman figure behind the equipment slots in the hero's window.
 
 ## What works (milestone 3.128)
 
